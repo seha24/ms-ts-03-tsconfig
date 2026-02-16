@@ -3,4 +3,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 let userName;
 userName = 'John';
 console.log(userName);
+function add(a, b) {
+    return a + b;
+}
+console.log(add(1, 3));
 //# sourceMappingURL=app.js.map
