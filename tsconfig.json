@@ -8,7 +8,7 @@
     // Environment Settings
     "module": "nodenext",
     "target": "es2022",
-    "types": [],
+    // "types": [],
 
     // JavaScript Support (From Tutorial)
     "allowJs": true,
